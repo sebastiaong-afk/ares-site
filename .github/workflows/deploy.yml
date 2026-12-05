@@ -13,7 +13,7 @@ jobs:
       - name: Montar site
         run: |
           mkdir -p public
-          cp index.html prototipo.html styles.css main.js proto.js public/
+          cp index.html prototipo.html styles.css main.js proto.js CNAME public/
           base64 -d assets.tgz.b64 > assets.tgz
           tar xzf assets.tgz -C public
           touch public/.nojekyll
@@ -24,3 +24,4 @@ jobs:
           publish_dir: ./public
           publish_branch: gh-pages
           enable_jekyll: false
+          cname: ares.seabrasil.com.br
