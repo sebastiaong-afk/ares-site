@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protótipo do ARES — painel com dados fictícios</title>
+<meta name="description" content="Protótipo interativo do ARES: painel de escritórios fictícios, ficha com classificação e confiança, aprovação humana e livro de decisões encadeado por SHA-256.">
+<meta name="theme-color" content="#0B1F3A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Protótipo do ARES — a regra decide, a pessoa aprova">
+<meta property="og:description" content="Painel com dados fictícios e livro de decisões lacrado por SHA-256.">
+<meta property="og:url" content="https://sebastiaong-afk.github.io/ares-site/prototipo.html">
+<meta property="og:image" content="https://sebastiaong-afk.github.io/ares-site/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="ARES — início"><img src="assets/logo.png" alt="ARES — Inteligência que gera resultados" width="374" height="127"></a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="./#como-funciona">Como funciona</a>
+      <a href="./#seguranca">Segurança</a>
+      <a href="./#parceiros">Parceiros</a>
+      <a href="./#duvidas">Dúvidas</a>
+      <a class="btn btn-primary" href="./">Voltar ao site</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="proto-hero" style="padding-top:46px">
+  <div class="wrap">
+    <span class="badge"><span class="dot" aria-hidden="true"></span>Protótipo · dados fictícios</span>
+    <h1>Painel do ARES</h1>
+    <p>Seis escritórios fictícios encontrados em publicações de exemplo. Abra uma ficha, veja a classificação e a confiança, e aprove ou barre o primeiro contato. Cada ação entra no livro de decisões com um lacre SHA-256 encadeado ao anterior, calculado de verdade no seu navegador.</p>
+    <div class="kpis" aria-live="polite">
+      <div class="kpi"><b id="k-total">6</b><span>escritórios na fila</span></div>
+      <div class="kpi"><b id="k-wait">0</b><span>aguardando aprovação</span></div>
+      <div class="kpi"><b id="k-ok">0</b><span>aprovados para 1º contato</span></div>
+      <div class="kpi"><b id="k-ledger">1</b><span>registros no livro</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:26px 0 40px">
+  <div class="wrap">
+    <div class="filters" role="search" aria-label="Filtros">
+      <label>Buscar<input id="f-q" type="search" placeholder="Nome do escritório"></label>
+      <label>Tribunal<select id="f-trib"><option value="">Todos</option></select></label>
+      <label>Prioridade<select id="f-prio"><option value="">Todas</option><option>Alta</option><option>Média</option><option>Baixa</option></select></label>
+      <label>Status<select id="f-status"><option value="">Todos</option></select></label>
+    </div>
+    <div class="app">
+      <div>
+        <div class="list-head" aria-hidden="true"><span>Escritório</span><span>Tribunal</span><span>Liberações 30d</span><span>Prioridade</span><span>Status</span></div>
+        <div class="list" id="list" aria-label="Escritórios"></div>
+      </div>
+      <aside class="detail" id="detail" aria-live="polite" aria-label="Ficha do escritório"></aside>
+    </div>
+
+    <div class="ledger" id="livro">
+      <div class="ledger-head">
+        <div><h2 style="font-size:1.5rem;margin:0">Livro de decisões</h2><p style="margin:4px 0 0;color:var(--muted);font-size:.93rem">hash = SHA-256(hash anterior + dados do registro). Mude um registro antigo e a corrente quebra.</p></div>
+        <div class="ledger-tools">
+          <button class="btn btn-line" id="b-verify" type="button">Verificar a corrente</button>
+          <button class="btn btn-line" id="b-tamper" type="button">Simular adulteração</button>
+          <button class="btn btn-line" id="b-reset" type="button">Recomeçar a demonstração</button>
+        </div>
+      </div>
+      <div class="verify" id="verify" role="status"></div>
+      <ol class="chain" id="chain" reversed></ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site" style="margin-top:20px">
+  <div class="wrap">
+    <img src="assets/logo-white.png" alt="ARES" width="374" height="127" >
+    <div>© 2026 ARES — Inteligência que gera resultados</div>
+    <div class="foot-notes"><p>Todos os nomes, números de OAB e trechos de publicação desta página são fictícios. Nada aqui é enviado a servidor: as ações valem só nesta aba do navegador.</p></div>
+  </div>
+</footer>
+<div class="proto-bar" role="note">Protótipo — dados fictícios, sem integração real com tribunais</div>
+<script src="main.js" defer></script>
+<script src="proto.js" defer></script>
+</body>
+</html>
