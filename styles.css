@@ -180,6 +180,7 @@ section{padding:88px 0}
 .cta p{color:#C9D6EA}
 .cta .btns{display:flex;flex-direction:column;gap:12px}
 .contact-soon{font-size:.92rem;color:#9FB4D3;text-align:center}
+.contact-soon a{color:#BFE6FF}
 
 /* Footer */
 footer.site{background:var(--navy-2);color:#9FB4D3;padding:44px 0 30px;margin-top:0;font-size:.92rem}
