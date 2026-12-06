@@ -17,6 +17,12 @@ jobs:
           base64 -d assets.tgz.b64 > assets.tgz
           tar xzf assets.tgz -C public
           touch public/.nojekyll
+      - name: Gerar imagem de compartilhamento
+        continue-on-error: true
+        run: |
+          sudo apt-get install -y fonts-dejavu-core >/dev/null 2>&1 || true
+          python3 -m pip install --quiet pillow
+          python3 tools/og.py ares public
       - name: Publicar no branch gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:
