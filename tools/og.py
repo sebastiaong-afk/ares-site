@@ -25,8 +25,7 @@ def center(d, y, text, f, fill):
 img = Image.new("RGB", (W, H), "white")
 d = ImageDraw.Draw(img)
 symbol_path = os.path.join(out, "assets", "symbol.png")
-logo_path = os.path.join(out, "assets", "logo.png")
-mark = Image.open(symbol_path if os.path.exists(symbol_path) else logo_path).convert("RGBA")
+mark = Image.open(symbol_path).convert("RGBA")
 mh = 168
 mw = int(mark.width * mh / mark.height)
 mark = mark.resize((mw, mh))

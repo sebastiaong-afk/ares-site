@@ -38,6 +38,11 @@
   var telHint=document.getElementById('telefone-ajuda');
 
   function digits(v){return String(v||'').replace(/\D/g,'');}
+  function phoneOk(d){
+    if(d.length===10 || d.length===11) return true;
+    if((d.length===12 || d.length===13) && d.indexOf('55')===0) return true;
+    return false;
+  }
   function showError(id,msg){
     var input=document.getElementById(id);
     var err=document.getElementById(id+'-erro');
@@ -85,8 +90,8 @@
     if(empresa.length<2 || empresa.length>120) fail('empresa','Informe o nome da empresa.');
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) fail('email','Informe um e-mail válido.');
     if(phoneRequired()){
-      if(telefone.length!==10 && telefone.length!==11) fail('telefone','Informe um telefone com DDD ou escolha contato por e-mail.');
-    }else if(telefone && telefone.length!==10 && telefone.length!==11){
+      if(!phoneOk(telefone)) fail('telefone','Informe um telefone com DDD ou escolha contato por e-mail.');
+    }else if(telefone && !phoneOk(telefone)){
       fail('telefone','Informe um telefone com DDD ou escolha contato por e-mail.');
     }
     if(mensagem.length>1000) fail('mensagem','A mensagem pode ter até 1.000 caracteres.');
