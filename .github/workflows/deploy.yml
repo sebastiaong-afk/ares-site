@@ -13,7 +13,7 @@ jobs:
       - name: Montar site
         run: |
           mkdir -p public
-          cp index.html prototipo.html styles.css main.js proto.js CNAME public/
+          cp index.html prototipo.html privacidade.html 404.html styles.css main.js CNAME public/
           base64 -d assets.tgz.b64 > assets.tgz
           tar xzf assets.tgz -C public
           touch public/.nojekyll
