@@ -1,0 +1,3 @@
+# Versão de preparo: a indexação continua impedida pela meta tag noindex das páginas.
+User-agent: *
+Allow: /

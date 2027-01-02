@@ -1,0 +1,18 @@
+# ARES Connect · Sea Brasil Hub
+
+> O ARES Connect é a Inteligência de Receita da Sea Brasil Hub. Ajuda equipes comerciais B2B a acompanhar contatos, organizar oportunidades e preparar a próxima ação, com aprovação de uma pessoa.
+
+O ARES Connect é pensado para empresas B2B com equipe de vendas, com foco inicial em distribuidores regionais de alimentos e bens de consumo. A IA propõe, a regra decide, a pessoa aprova.
+
+## Páginas
+
+- [ARES Connect · Sea Brasil Hub](https://ares.seabrasil.com.br/): apresentação do ARES Connect, capacidades, público e perguntas frequentes.
+- [Aviso de Privacidade](https://ares.seabrasil.com.br/privacidade.html): como a Sea Brasil Hub Ltda trata dados pessoais na página do ARES Connect.
+
+## Seções
+
+- [Como atua](https://ares.seabrasil.com.br/#como-atua): acompanhamento do contato, organização das oportunidades, preparação da próxima ação e aprovação pela equipe.
+- [Capacidades](https://ares.seabrasil.com.br/#capacidades): radar de oportunidades, ação sugerida, aprovação humana, conversa registrada, funil, proposta e resultados.
+- [Para quem é](https://ares.seabrasil.com.br/#para-quem): equipes comerciais B2B e distribuidores regionais.
+- [Perguntas frequentes](https://ares.seabrasil.com.br/#duvidas): respostas sobre o ARES Connect.
+- [Contato](https://ares.seabrasil.com.br/#contato): Converse com a Sea Brasil Hub e conheça o ARES Connect.
